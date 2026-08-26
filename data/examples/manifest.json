@@ -1,0 +1,65 @@
+{
+  "dataset_id": "demo_backend_v1",
+  "version": "1.0",
+  "description": "Deterministic demo corpus for Backend Engineer ranking. Qualitative expectations only — scores come from a live run.",
+  "job_file": "job_backend.txt",
+  "job_title": "Backend Engineer",
+  "required_skills": ["Java", "Spring Boot", "Kafka"],
+  "preferred_skills": ["Docker", "AWS"],
+  "resumes": [
+    {
+      "file": "resumes/01_priya_sharma.pdf",
+      "name": "Priya Sharma",
+      "intended_fit": "strong",
+      "notes": "Exact required skills + Docker + CS degree + relevant project"
+    },
+    {
+      "file": "resumes/02_marcus_chen.pdf",
+      "name": "Marcus Chen",
+      "intended_fit": "solid",
+      "notes": "Java/Spring experience; missing Kafka/Docker"
+    },
+    {
+      "file": "resumes/03_elena_rossi.pdf",
+      "name": "Elena Rossi",
+      "intended_fit": "marginal",
+      "notes": "Backend experience in Python/Django; not Java stack"
+    },
+    {
+      "file": "resumes/04_jordan_lee.pdf",
+      "name": "Jordan Lee",
+      "intended_fit": "semantic",
+      "notes": "Adjacent stack (JVM/Pulsar); keyword-poor, embedding-friendlier"
+    },
+    {
+      "file": "resumes/05_sam_ortiz.pdf",
+      "name": "Sam Ortiz",
+      "intended_fit": "irrelevant",
+      "notes": "Designer profile; should rank near the bottom"
+    },
+    {
+      "file": "resumes/06_aisha_khan.pdf",
+      "name": "Aisha Khan",
+      "intended_fit": "strong_partial",
+      "notes": "Java + Kafka + AWS; no Spring Boot listed"
+    }
+  ],
+  "qualitative_expectations": {
+    "top_should_include": ["Priya Sharma"],
+    "bottom_should_include": ["Sam Ortiz"],
+    "skill_filter_kafka": {
+      "query": "Kafka",
+      "should_remain": ["Priya Sharma", "Aisha Khan"],
+      "should_drop_or_hide": ["Sam Ortiz"]
+    },
+    "disclaimer": "Exact numeric scores and ranks depend on live LLM/embeddings; do not treat this file as production results."
+  },
+  "scoring_weights_default": {
+    "required_skills": 0.35,
+    "experience": 0.25,
+    "projects": 0.15,
+    "education": 0.10,
+    "preferred_skills": 0.10,
+    "semantic_similarity": 0.05
+  }
+}

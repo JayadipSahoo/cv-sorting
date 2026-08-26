@@ -1,0 +1,978 @@
+{
+  "artifact_path": "/Users/user/Desktop/cv-sorting/data/evaluation/results/phase11_default.json",
+  "configuration": {
+    "app_version": "0.1.0",
+    "dataset_id": "eval_v1",
+    "dataset_path": "/Users/user/Desktop/cv-sorting/data/evaluation/dataset_v1.json",
+    "dataset_version": "1.0",
+    "embedding_mode": "fake",
+    "embedding_model": "fake-embeddings-eval",
+    "ks": [
+      1,
+      3,
+      5
+    ],
+    "llm_mode": "stub",
+    "llm_model": "stub",
+    "prompt_version": "candidate_evaluation_v1.txt",
+    "relevance_threshold": 2.0,
+    "systems": [
+      "keyword",
+      "embedding",
+      "llm",
+      "hybrid"
+    ],
+    "weights_profile": "default"
+  },
+  "experiment_id": "phase11_default",
+  "notes": [
+    "Metrics are computed from system rankings against hand-labeled relevance.",
+    "Unavailable values are reported as null; results are not manufactured."
+  ],
+  "systems": {
+    "embedding": {
+      "aggregate_metrics": {
+        "map": 0.8500000000000001,
+        "ndcg": 0.8915708356327116,
+        "ndcg_at_k": {
+          "1": 0.7142857142857143,
+          "3": 0.7898028076570358,
+          "5": 0.8915708356327116
+        },
+        "notes": [],
+        "precision": 0.6,
+        "precision_at_k": {
+          "1": 1.0,
+          "3": 0.6666666666666666,
+          "5": 0.6
+        },
+        "ranked_count": 10,
+        "recall": 1.0,
+        "recall_at_k": {
+          "1": 0.3333333333333333,
+          "3": 0.6666666666666666,
+          "5": 1.0
+        },
+        "relevant_count": 6
+      },
+      "per_query": [
+        {
+          "job_id": "JOB_BACKEND",
+          "metrics": {
+            "map": 1.0,
+            "ndcg": 0.8636036727577974,
+            "ndcg_at_k": {
+              "1": 0.42857142857142855,
+              "3": 0.8579514172105233,
+              "5": 0.8636036727577974
+            },
+            "notes": [],
+            "precision": 0.6,
+            "precision_at_k": {
+              "1": 1.0,
+              "3": 1.0,
+              "5": 0.6
+            },
+            "ranked_count": 5,
+            "recall": 1.0,
+            "recall_at_k": {
+              "1": 0.3333333333333333,
+              "3": 1.0,
+              "5": 1.0
+            },
+            "relevant_count": 3
+          },
+          "ranking": {
+            "available": true,
+            "job_id": "JOB_BACKEND",
+            "metadata": {
+              "embedding_model": "fake-embeddings-eval"
+            },
+            "ranked_ids": [
+              "BE_SOLID",
+              "BE_STRONG",
+              "BE_SEMANTIC",
+              "BE_MARGINAL",
+              "BE_IRRELEVANT"
+            ],
+            "rankings": [
+              {
+                "candidate_id": "BE_SOLID",
+                "detail": {
+                  "model": "fake-embeddings-eval",
+                  "similarity": 1.0000000000000002,
+                  "status": "computed"
+                },
+                "rank": 1,
+                "score": 100.0,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "BE_STRONG",
+                "detail": {
+                  "model": "fake-embeddings-eval",
+                  "similarity": 1.0000000000000002,
+                  "status": "computed"
+                },
+                "rank": 2,
+                "score": 100.0,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "BE_SEMANTIC",
+                "detail": {
+                  "model": "fake-embeddings-eval",
+                  "similarity": 0.9685820491779737,
+                  "status": "computed"
+                },
+                "rank": 3,
+                "score": 96.8582,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "BE_MARGINAL",
+                "detail": {
+                  "model": "fake-embeddings-eval",
+                  "similarity": 0.9647638212377323,
+                  "status": "computed"
+                },
+                "rank": 4,
+                "score": 96.4764,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "BE_IRRELEVANT",
+                "detail": {
+                  "model": "fake-embeddings-eval",
+                  "similarity": 0.0,
+                  "status": "computed"
+                },
+                "rank": 5,
+                "score": 0.0,
+                "status": "scored"
+              }
+            ],
+            "system": "embedding",
+            "unavailable_reason": null
+          }
+        },
+        {
+          "job_id": "JOB_FRONTEND",
+          "metrics": {
+            "map": 0.7000000000000001,
+            "ndcg": 0.9195379985076257,
+            "ndcg_at_k": {
+              "1": 1.0,
+              "3": 0.7216541981035484,
+              "5": 0.9195379985076257
+            },
+            "notes": [],
+            "precision": 0.6,
+            "precision_at_k": {
+              "1": 1.0,
+              "3": 0.3333333333333333,
+              "5": 0.6
+            },
+            "ranked_count": 5,
+            "recall": 1.0,
+            "recall_at_k": {
+              "1": 0.3333333333333333,
+              "3": 0.3333333333333333,
+              "5": 1.0
+            },
+            "relevant_count": 3
+          },
+          "ranking": {
+            "available": true,
+            "job_id": "JOB_FRONTEND",
+            "metadata": {
+              "embedding_model": "fake-embeddings-eval"
+            },
+            "ranked_ids": [
+              "FE_STRONG",
+              "FE_IRRELEVANT",
+              "FE_MARGINAL",
+              "FE_SEMANTIC",
+              "FE_SOLID"
+            ],
+            "rankings": [
+              {
+                "candidate_id": "FE_STRONG",
+                "detail": {
+                  "model": "fake-embeddings-eval",
+                  "similarity": 1.0000000000000002,
+                  "status": "computed"
+                },
+                "rank": 1,
+                "score": 100.0,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "FE_IRRELEVANT",
+                "detail": {
+                  "model": "fake-embeddings-eval",
+                  "similarity": 0.0,
+                  "status": "computed"
+                },
+                "rank": 2,
+                "score": 0.0,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "FE_MARGINAL",
+                "detail": {
+                  "model": "fake-embeddings-eval",
+                  "similarity": 0.0,
+                  "status": "computed"
+                },
+                "rank": 3,
+                "score": 0.0,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "FE_SEMANTIC",
+                "detail": {
+                  "model": "fake-embeddings-eval",
+                  "similarity": 0.0,
+                  "status": "computed"
+                },
+                "rank": 4,
+                "score": 0.0,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "FE_SOLID",
+                "detail": {
+                  "model": "fake-embeddings-eval",
+                  "similarity": 0.0,
+                  "status": "computed"
+                },
+                "rank": 5,
+                "score": 0.0,
+                "status": "scored"
+              }
+            ],
+            "system": "embedding",
+            "unavailable_reason": null
+          }
+        }
+      ]
+    },
+    "hybrid": {
+      "aggregate_metrics": {
+        "map": 0.9333333333333333,
+        "ndcg": 0.9843191827839859,
+        "ndcg_at_k": {
+          "1": 1.0,
+          "3": 0.9278345801896452,
+          "5": 0.9843191827839859
+        },
+        "notes": [],
+        "precision": 0.6,
+        "precision_at_k": {
+          "1": 1.0,
+          "3": 0.8333333333333333,
+          "5": 0.6
+        },
+        "ranked_count": 10,
+        "recall": 1.0,
+        "recall_at_k": {
+          "1": 0.3333333333333333,
+          "3": 0.8333333333333333,
+          "5": 1.0
+        },
+        "relevant_count": 6
+      },
+      "per_query": [
+        {
+          "job_id": "JOB_BACKEND",
+          "metrics": {
+            "map": 1.0,
+            "ndcg": 1.0,
+            "ndcg_at_k": {
+              "1": 1.0,
+              "3": 1.0,
+              "5": 1.0
+            },
+            "notes": [],
+            "precision": 0.6,
+            "precision_at_k": {
+              "1": 1.0,
+              "3": 1.0,
+              "5": 0.6
+            },
+            "ranked_count": 5,
+            "recall": 1.0,
+            "recall_at_k": {
+              "1": 0.3333333333333333,
+              "3": 1.0,
+              "5": 1.0
+            },
+            "relevant_count": 3
+          },
+          "ranking": {
+            "available": true,
+            "job_id": "JOB_BACKEND",
+            "metadata": {
+              "embedding_model": "fake-embeddings-eval",
+              "weights": {
+                "education": 0.1,
+                "experience": 0.25,
+                "preferred_skills": 0.1,
+                "projects": 0.15,
+                "required_skills": 0.35,
+                "semantic_similarity": 0.05
+              },
+              "weights_version": "default"
+            },
+            "ranked_ids": [
+              "BE_STRONG",
+              "BE_SOLID",
+              "BE_SEMANTIC",
+              "BE_MARGINAL",
+              "BE_IRRELEVANT"
+            ],
+            "rankings": [
+              {
+                "candidate_id": "BE_STRONG",
+                "detail": {
+                  "overall_score": 90,
+                  "recommendation": "Strong Match",
+                  "semantic_similarity": 1.0000000000000002,
+                  "semantic_status": "computed",
+                  "weights_version": "default"
+                },
+                "rank": 1,
+                "score": 90.0,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "BE_SOLID",
+                "detail": {
+                  "overall_score": 56,
+                  "recommendation": "Weak Match",
+                  "semantic_similarity": 1.0000000000000002,
+                  "semantic_status": "computed",
+                  "weights_version": "default"
+                },
+                "rank": 2,
+                "score": 56.0,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "BE_SEMANTIC",
+                "detail": {
+                  "overall_score": 40,
+                  "recommendation": "Weak Match",
+                  "semantic_similarity": 0.9685820491779737,
+                  "semantic_status": "computed",
+                  "weights_version": "default"
+                },
+                "rank": 3,
+                "score": 40.0,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "BE_MARGINAL",
+                "detail": {
+                  "overall_score": 30,
+                  "recommendation": "Poor Match",
+                  "semantic_similarity": 0.9647638212377323,
+                  "semantic_status": "computed",
+                  "weights_version": "default"
+                },
+                "rank": 4,
+                "score": 30.0,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "BE_IRRELEVANT",
+                "detail": {
+                  "overall_score": 25,
+                  "recommendation": "Poor Match",
+                  "semantic_similarity": 0.0,
+                  "semantic_status": "computed",
+                  "weights_version": "default"
+                },
+                "rank": 5,
+                "score": 25.0,
+                "status": "scored"
+              }
+            ],
+            "system": "hybrid",
+            "unavailable_reason": null
+          }
+        },
+        {
+          "job_id": "JOB_FRONTEND",
+          "metrics": {
+            "map": 0.8666666666666667,
+            "ndcg": 0.9686383655679718,
+            "ndcg_at_k": {
+              "1": 1.0,
+              "3": 0.8556691603792903,
+              "5": 0.9686383655679718
+            },
+            "notes": [],
+            "precision": 0.6,
+            "precision_at_k": {
+              "1": 1.0,
+              "3": 0.6666666666666666,
+              "5": 0.6
+            },
+            "ranked_count": 5,
+            "recall": 1.0,
+            "recall_at_k": {
+              "1": 0.3333333333333333,
+              "3": 0.6666666666666666,
+              "5": 1.0
+            },
+            "relevant_count": 3
+          },
+          "ranking": {
+            "available": true,
+            "job_id": "JOB_FRONTEND",
+            "metadata": {
+              "embedding_model": "fake-embeddings-eval",
+              "weights": {
+                "education": 0.1,
+                "experience": 0.25,
+                "preferred_skills": 0.1,
+                "projects": 0.15,
+                "required_skills": 0.35,
+                "semantic_similarity": 0.05
+              },
+              "weights_version": "default"
+            },
+            "ranked_ids": [
+              "FE_STRONG",
+              "FE_SOLID",
+              "FE_IRRELEVANT",
+              "FE_MARGINAL",
+              "FE_SEMANTIC"
+            ],
+            "rankings": [
+              {
+                "candidate_id": "FE_STRONG",
+                "detail": {
+                  "overall_score": 95,
+                  "recommendation": "Strong Match",
+                  "semantic_similarity": 1.0000000000000002,
+                  "semantic_status": "computed",
+                  "weights_version": "default"
+                },
+                "rank": 1,
+                "score": 95.0,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "FE_SOLID",
+                "detail": {
+                  "overall_score": 58,
+                  "recommendation": "Weak Match",
+                  "semantic_similarity": 0.0,
+                  "semantic_status": "computed",
+                  "weights_version": "default"
+                },
+                "rank": 2,
+                "score": 58.0,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "FE_IRRELEVANT",
+                "detail": {
+                  "overall_score": 35,
+                  "recommendation": "Poor Match",
+                  "semantic_similarity": 0.0,
+                  "semantic_status": "computed",
+                  "weights_version": "default"
+                },
+                "rank": 3,
+                "score": 35.0,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "FE_MARGINAL",
+                "detail": {
+                  "overall_score": 35,
+                  "recommendation": "Poor Match",
+                  "semantic_similarity": 0.0,
+                  "semantic_status": "computed",
+                  "weights_version": "default"
+                },
+                "rank": 4,
+                "score": 35.0,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "FE_SEMANTIC",
+                "detail": {
+                  "overall_score": 25,
+                  "recommendation": "Poor Match",
+                  "semantic_similarity": 0.0,
+                  "semantic_status": "computed",
+                  "weights_version": "default"
+                },
+                "rank": 5,
+                "score": 25.0,
+                "status": "scored"
+              }
+            ],
+            "system": "hybrid",
+            "unavailable_reason": null
+          }
+        }
+      ]
+    },
+    "keyword": {
+      "aggregate_metrics": {
+        "map": 0.8916666666666666,
+        "ndcg": 0.9811167223573879,
+        "ndcg_at_k": {
+          "1": 1.0,
+          "3": 0.9037794402528602,
+          "5": 0.9811167223573879
+        },
+        "notes": [],
+        "precision": 0.6,
+        "precision_at_k": {
+          "1": 1.0,
+          "3": 0.6666666666666666,
+          "5": 0.6
+        },
+        "ranked_count": 10,
+        "recall": 1.0,
+        "recall_at_k": {
+          "1": 0.3333333333333333,
+          "3": 0.6666666666666666,
+          "5": 1.0
+        },
+        "relevant_count": 6
+      },
+      "per_query": [
+        {
+          "job_id": "JOB_BACKEND",
+          "metrics": {
+            "map": 0.9166666666666666,
+            "ndcg": 0.9871901582936081,
+            "ndcg_at_k": {
+              "1": 1.0,
+              "3": 0.9037794402528602,
+              "5": 0.9871901582936081
+            },
+            "notes": [],
+            "precision": 0.6,
+            "precision_at_k": {
+              "1": 1.0,
+              "3": 0.6666666666666666,
+              "5": 0.6
+            },
+            "ranked_count": 5,
+            "recall": 1.0,
+            "recall_at_k": {
+              "1": 0.3333333333333333,
+              "3": 0.6666666666666666,
+              "5": 1.0
+            },
+            "relevant_count": 3
+          },
+          "ranking": {
+            "available": true,
+            "job_id": "JOB_BACKEND",
+            "metadata": {
+              "normalizer": "AliasMapSkillNormalizer"
+            },
+            "ranked_ids": [
+              "BE_STRONG",
+              "BE_SOLID",
+              "BE_MARGINAL",
+              "BE_SEMANTIC",
+              "BE_IRRELEVANT"
+            ],
+            "rankings": [
+              {
+                "candidate_id": "BE_STRONG",
+                "detail": {
+                  "keyword_overlap": 33,
+                  "preferred_skills": 50,
+                  "required_skills": 100
+                },
+                "rank": 1,
+                "score": 83.3,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "BE_SOLID",
+                "detail": {
+                  "keyword_overlap": 33,
+                  "preferred_skills": 0,
+                  "required_skills": 33
+                },
+                "rank": 2,
+                "score": 26.4,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "BE_MARGINAL",
+                "detail": {
+                  "keyword_overlap": 33,
+                  "preferred_skills": 0,
+                  "required_skills": 0
+                },
+                "rank": 3,
+                "score": 3.3,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "BE_SEMANTIC",
+                "detail": {
+                  "keyword_overlap": 33,
+                  "preferred_skills": 0,
+                  "required_skills": 0
+                },
+                "rank": 4,
+                "score": 3.3,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "BE_IRRELEVANT",
+                "detail": {
+                  "keyword_overlap": 0,
+                  "preferred_skills": 0,
+                  "required_skills": 0
+                },
+                "rank": 5,
+                "score": 0.0,
+                "status": "scored"
+              }
+            ],
+            "system": "keyword",
+            "unavailable_reason": null
+          }
+        },
+        {
+          "job_id": "JOB_FRONTEND",
+          "metrics": {
+            "map": 0.8666666666666667,
+            "ndcg": 0.9750432864211677,
+            "ndcg_at_k": {
+              "1": 1.0,
+              "3": 0.9037794402528602,
+              "5": 0.9750432864211677
+            },
+            "notes": [],
+            "precision": 0.6,
+            "precision_at_k": {
+              "1": 1.0,
+              "3": 0.6666666666666666,
+              "5": 0.6
+            },
+            "ranked_count": 5,
+            "recall": 1.0,
+            "recall_at_k": {
+              "1": 0.3333333333333333,
+              "3": 0.6666666666666666,
+              "5": 1.0
+            },
+            "relevant_count": 3
+          },
+          "ranking": {
+            "available": true,
+            "job_id": "JOB_FRONTEND",
+            "metadata": {
+              "normalizer": "AliasMapSkillNormalizer"
+            },
+            "ranked_ids": [
+              "FE_STRONG",
+              "FE_SOLID",
+              "FE_MARGINAL",
+              "FE_IRRELEVANT",
+              "FE_SEMANTIC"
+            ],
+            "rankings": [
+              {
+                "candidate_id": "FE_STRONG",
+                "detail": {
+                  "keyword_overlap": 100,
+                  "preferred_skills": 50,
+                  "required_skills": 100
+                },
+                "rank": 1,
+                "score": 90.0,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "FE_SOLID",
+                "detail": {
+                  "keyword_overlap": 67,
+                  "preferred_skills": 0,
+                  "required_skills": 67
+                },
+                "rank": 2,
+                "score": 53.6,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "FE_MARGINAL",
+                "detail": {
+                  "keyword_overlap": 67,
+                  "preferred_skills": 0,
+                  "required_skills": 0
+                },
+                "rank": 3,
+                "score": 6.7,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "FE_IRRELEVANT",
+                "detail": {
+                  "keyword_overlap": 33,
+                  "preferred_skills": 0,
+                  "required_skills": 0
+                },
+                "rank": 4,
+                "score": 3.3,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "FE_SEMANTIC",
+                "detail": {
+                  "keyword_overlap": 33,
+                  "preferred_skills": 0,
+                  "required_skills": 0
+                },
+                "rank": 5,
+                "score": 3.3,
+                "status": "scored"
+              }
+            ],
+            "system": "keyword",
+            "unavailable_reason": null
+          }
+        }
+      ]
+    },
+    "llm": {
+      "aggregate_metrics": {
+        "map": 0.8333333333333333,
+        "ndcg": 0.749124880652987,
+        "ndcg_at_k": {
+          "1": 0.7142857142857143,
+          "3": 0.7594486006321506,
+          "5": 0.749124880652987
+        },
+        "notes": [],
+        "precision": 0.55,
+        "precision_at_k": {
+          "1": 1.0,
+          "3": 0.8333333333333333,
+          "5": 0.55
+        },
+        "ranked_count": 9,
+        "recall": 0.8333333333333333,
+        "recall_at_k": {
+          "1": 0.3333333333333333,
+          "3": 0.8333333333333333,
+          "5": 0.8333333333333333
+        },
+        "relevant_count": 6
+      },
+      "per_query": [
+        {
+          "job_id": "JOB_BACKEND",
+          "metrics": {
+            "map": 1.0,
+            "ndcg": 1.0,
+            "ndcg_at_k": {
+              "1": 1.0,
+              "3": 1.0,
+              "5": 1.0
+            },
+            "notes": [],
+            "precision": 0.6,
+            "precision_at_k": {
+              "1": 1.0,
+              "3": 1.0,
+              "5": 0.6
+            },
+            "ranked_count": 5,
+            "recall": 1.0,
+            "recall_at_k": {
+              "1": 0.3333333333333333,
+              "3": 1.0,
+              "5": 1.0
+            },
+            "relevant_count": 3
+          },
+          "ranking": {
+            "available": true,
+            "job_id": "JOB_BACKEND",
+            "metadata": {
+              "failures": 0,
+              "llm_model": "stub",
+              "mode": "stub",
+              "prompt_version": "candidate_evaluation_v1.txt"
+            },
+            "ranked_ids": [
+              "BE_STRONG",
+              "BE_SOLID",
+              "BE_SEMANTIC",
+              "BE_MARGINAL",
+              "BE_IRRELEVANT"
+            ],
+            "rankings": [
+              {
+                "candidate_id": "BE_STRONG",
+                "detail": {
+                  "recommendation": "Strong Match",
+                  "requirement_count": 5
+                },
+                "rank": 1,
+                "score": 90.5,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "BE_SOLID",
+                "detail": {
+                  "recommendation": "Moderate Match",
+                  "requirement_count": 5
+                },
+                "rank": 2,
+                "score": 67.5,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "BE_SEMANTIC",
+                "detail": {
+                  "recommendation": "Moderate Match",
+                  "requirement_count": 5
+                },
+                "rank": 3,
+                "score": 47.5,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "BE_MARGINAL",
+                "detail": {
+                  "recommendation": "Weak Match",
+                  "requirement_count": 5
+                },
+                "rank": 4,
+                "score": 45.0,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "BE_IRRELEVANT",
+                "detail": {
+                  "recommendation": "Poor Match",
+                  "requirement_count": 5
+                },
+                "rank": 5,
+                "score": 20.0,
+                "status": "scored"
+              }
+            ],
+            "system": "llm",
+            "unavailable_reason": null
+          }
+        },
+        {
+          "job_id": "JOB_FRONTEND",
+          "metrics": {
+            "map": 0.6666666666666666,
+            "ndcg": 0.4982497613059739,
+            "ndcg_at_k": {
+              "1": 0.42857142857142855,
+              "3": 0.5188972012643011,
+              "5": 0.4982497613059739
+            },
+            "notes": [],
+            "precision": 0.5,
+            "precision_at_k": {
+              "1": 1.0,
+              "3": 0.6666666666666666,
+              "5": 0.5
+            },
+            "ranked_count": 4,
+            "recall": 0.6666666666666666,
+            "recall_at_k": {
+              "1": 0.3333333333333333,
+              "3": 0.6666666666666666,
+              "5": 0.6666666666666666
+            },
+            "relevant_count": 3
+          },
+          "ranking": {
+            "available": true,
+            "job_id": "JOB_FRONTEND",
+            "metadata": {
+              "failures": 1,
+              "llm_model": "stub",
+              "mode": "stub",
+              "prompt_version": "candidate_evaluation_v1.txt"
+            },
+            "ranked_ids": [
+              "FE_SOLID",
+              "FE_SEMANTIC",
+              "FE_MARGINAL",
+              "FE_IRRELEVANT"
+            ],
+            "rankings": [
+              {
+                "candidate_id": "FE_SOLID",
+                "detail": {
+                  "recommendation": "Moderate Match",
+                  "requirement_count": 5
+                },
+                "rank": 1,
+                "score": 77.5,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "FE_SEMANTIC",
+                "detail": {
+                  "recommendation": "Moderate Match",
+                  "requirement_count": 5
+                },
+                "rank": 2,
+                "score": 55.0,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "FE_MARGINAL",
+                "detail": {
+                  "recommendation": "Weak Match",
+                  "requirement_count": 5
+                },
+                "rank": 3,
+                "score": 40.0,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "FE_IRRELEVANT",
+                "detail": {
+                  "recommendation": "Poor Match",
+                  "requirement_count": 5
+                },
+                "rank": 4,
+                "score": 20.0,
+                "status": "scored"
+              },
+              {
+                "candidate_id": "FE_STRONG",
+                "detail": {
+                  "error": "FakeLLMProvider has no remaining responses"
+                },
+                "rank": null,
+                "score": null,
+                "status": "unavailable"
+              }
+            ],
+            "system": "llm",
+            "unavailable_reason": null
+          }
+        }
+      ]
+    }
+  }
+}

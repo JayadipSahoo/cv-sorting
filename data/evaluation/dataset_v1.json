@@ -1,0 +1,802 @@
+{
+  "dataset_id": "eval_v1",
+  "version": "1.0",
+  "description": "Synthetic labeled corpus for CV ranking experiments. Labels are hand-assigned (0-3).",
+  "relevance_scale": {
+    "3": "Strong fit",
+    "2": "Relevant",
+    "1": "Marginal",
+    "0": "Not relevant"
+  },
+  "default_relevance_threshold": 2,
+  "queries": [
+    {
+      "job": {
+        "job_id": "JOB_BACKEND",
+        "title": "Backend Engineer",
+        "required_skills": ["Java", "Spring Boot", "Kafka"],
+        "preferred_skills": ["Docker", "AWS"],
+        "responsibilities": [
+          "Build REST APIs",
+          "Design event-driven services",
+          "Operate production microservices"
+        ],
+        "experience_required_years": 3,
+        "education_requirements": ["Computer Science"],
+        "keywords": ["backend", "microservices", "distributed systems"]
+      },
+      "candidates": [
+        {
+          "relevance": 3,
+          "resume": {
+            "candidate_id": "BE_STRONG",
+            "name": "Priya Sharma",
+            "skills": ["Java", "Spring Boot", "Kafka", "Docker", "PostgreSQL"],
+            "experience": [
+              {
+                "company": "Acme Corp",
+                "role": "Senior Backend Engineer",
+                "years": 5,
+                "skills": ["Java", "Spring Boot", "Kafka"],
+                "responsibilities": [
+                  "Built REST APIs using Spring Boot",
+                  "Designed Kafka event pipelines"
+                ]
+              }
+            ],
+            "projects": [
+              {
+                "name": "Order Processing System",
+                "description": "Event-driven order pipeline",
+                "technologies": ["Java", "Kafka", "Docker"]
+              }
+            ],
+            "education": [
+              {
+                "degree": "B.S.",
+                "field": "Computer Science",
+                "institution": "State University"
+              }
+            ],
+            "certifications": []
+          },
+          "llm_stub_response": {
+            "requirement_scores": [
+              {
+                "requirement": "Java",
+                "score": 95,
+                "evidence": "5 years Java experience at Acme Corp",
+                "missing_data": false,
+                "missing_reason": null
+              },
+              {
+                "requirement": "Spring Boot",
+                "score": 92,
+                "evidence": "Built REST APIs using Spring Boot at Acme Corp",
+                "missing_data": false,
+                "missing_reason": null
+              },
+              {
+                "requirement": "Kafka",
+                "score": 90,
+                "evidence": "Designed Kafka event pipelines at Acme Corp",
+                "missing_data": false,
+                "missing_reason": null
+              },
+              {
+                "requirement": "Docker",
+                "score": 85,
+                "evidence": "Docker listed in skills and Order Processing System project",
+                "missing_data": false,
+                "missing_reason": null
+              },
+              {
+                "requirement": "AWS",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No AWS experience listed in candidate data"
+              }
+            ],
+            "strengths": ["Strong Java backend experience", "Kafka production experience"],
+            "gaps": ["No AWS experience listed"],
+            "recommendation": "Strong Match"
+          }
+        },
+        {
+          "relevance": 2,
+          "resume": {
+            "candidate_id": "BE_SOLID",
+            "name": "Marcus Chen",
+            "skills": ["Java", "Spring", "SQL", "Redis"],
+            "experience": [
+              {
+                "company": "FinServe",
+                "role": "Backend Developer",
+                "years": 3,
+                "skills": ["Java", "Spring"],
+                "responsibilities": ["Maintained payment APIs with Spring"]
+              }
+            ],
+            "projects": [
+              {
+                "name": "Billing Service",
+                "description": "Internal billing microservice",
+                "technologies": ["Java", "SQL"]
+              }
+            ],
+            "education": [
+              {
+                "degree": "B.S.",
+                "field": "Computer Science",
+                "institution": "Tech College"
+              }
+            ],
+            "certifications": []
+          },
+          "llm_stub_response": {
+            "requirement_scores": [
+              {
+                "requirement": "Java",
+                "score": 80,
+                "evidence": "3 years Java experience at FinServe",
+                "missing_data": false,
+                "missing_reason": null
+              },
+              {
+                "requirement": "Spring Boot",
+                "score": 55,
+                "evidence": "Maintained payment APIs with Spring at FinServe",
+                "missing_data": false,
+                "missing_reason": null
+              },
+              {
+                "requirement": "Kafka",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No Kafka experience listed in candidate data"
+              },
+              {
+                "requirement": "Docker",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No Docker experience listed in candidate data"
+              },
+              {
+                "requirement": "AWS",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No AWS experience listed in candidate data"
+              }
+            ],
+            "strengths": ["Solid Java backend background"],
+            "gaps": ["No Kafka experience listed", "No Docker experience listed"],
+            "recommendation": "Moderate Match"
+          }
+        },
+        {
+          "relevance": 1,
+          "resume": {
+            "candidate_id": "BE_MARGINAL",
+            "name": "Elena Rossi",
+            "skills": ["Python", "Django", "PostgreSQL", "Redis"],
+            "experience": [
+              {
+                "company": "DataNest",
+                "role": "Backend Engineer",
+                "years": 4,
+                "skills": ["Python", "Django"],
+                "responsibilities": ["Built REST APIs with Django"]
+              }
+            ],
+            "projects": [
+              {
+                "name": "Analytics API",
+                "description": "Internal analytics service",
+                "technologies": ["Python", "PostgreSQL"]
+              }
+            ],
+            "education": [
+              {
+                "degree": "B.S.",
+                "field": "Software Engineering",
+                "institution": "Polytechnic"
+              }
+            ],
+            "certifications": []
+          },
+          "llm_stub_response": {
+            "requirement_scores": [
+              {
+                "requirement": "Java",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No Java experience listed in candidate data"
+              },
+              {
+                "requirement": "Spring Boot",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No Spring Boot experience listed in candidate data"
+              },
+              {
+                "requirement": "Kafka",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No Kafka experience listed in candidate data"
+              },
+              {
+                "requirement": "Docker",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No Docker experience listed in candidate data"
+              },
+              {
+                "requirement": "AWS",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No AWS experience listed in candidate data"
+              }
+            ],
+            "strengths": ["Backend API experience with Python"],
+            "gaps": ["Missing Java", "Missing Spring Boot", "Missing Kafka"],
+            "recommendation": "Weak Match"
+          }
+        },
+        {
+          "relevance": 0,
+          "resume": {
+            "candidate_id": "BE_IRRELEVANT",
+            "name": "Sam Ortiz",
+            "skills": ["Photoshop", "Illustrator", "Figma", "Brand Strategy"],
+            "experience": [
+              {
+                "company": "Studio North",
+                "role": "Graphic Designer",
+                "years": 6,
+                "skills": ["Photoshop", "Figma"],
+                "responsibilities": ["Designed marketing collateral"]
+              }
+            ],
+            "projects": [
+              {
+                "name": "Brand Refresh",
+                "description": "Visual identity redesign",
+                "technologies": ["Figma", "Illustrator"]
+              }
+            ],
+            "education": [
+              {
+                "degree": "B.F.A.",
+                "field": "Graphic Design",
+                "institution": "Art School"
+              }
+            ],
+            "certifications": []
+          },
+          "llm_stub_response": {
+            "requirement_scores": [
+              {
+                "requirement": "Java",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No Java experience listed in candidate data"
+              },
+              {
+                "requirement": "Spring Boot",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No Spring Boot experience listed in candidate data"
+              },
+              {
+                "requirement": "Kafka",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No Kafka experience listed in candidate data"
+              },
+              {
+                "requirement": "Docker",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No Docker experience listed in candidate data"
+              },
+              {
+                "requirement": "AWS",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No AWS experience listed in candidate data"
+              }
+            ],
+            "strengths": [],
+            "gaps": ["No backend engineering experience listed"],
+            "recommendation": "Poor Match"
+          }
+        },
+        {
+          "relevance": 2,
+          "resume": {
+            "candidate_id": "BE_SEMANTIC",
+            "name": "Jordan Lee",
+            "skills": ["JVM", "Micronaut", "Apache Pulsar", "Kubernetes"],
+            "experience": [
+              {
+                "company": "StreamCo",
+                "role": "Platform Engineer",
+                "years": 4,
+                "skills": ["JVM", "Apache Pulsar"],
+                "responsibilities": [
+                  "Built event-driven microservices on the JVM",
+                  "Operated streaming platforms with Apache Pulsar"
+                ]
+              }
+            ],
+            "projects": [
+              {
+                "name": "Event Bus",
+                "description": "Internal streaming backbone",
+                "technologies": ["JVM", "Apache Pulsar", "Kubernetes"]
+              }
+            ],
+            "education": [
+              {
+                "degree": "M.S.",
+                "field": "Computer Science",
+                "institution": "Institute of Technology"
+              }
+            ],
+            "certifications": []
+          },
+          "llm_stub_response": {
+            "requirement_scores": [
+              {
+                "requirement": "Java",
+                "score": 50,
+                "evidence": "Built event-driven microservices on the JVM at StreamCo",
+                "missing_data": false,
+                "missing_reason": null
+              },
+              {
+                "requirement": "Spring Boot",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No Spring Boot experience listed in candidate data"
+              },
+              {
+                "requirement": "Kafka",
+                "score": 45,
+                "evidence": "Operated streaming platforms with Apache Pulsar at StreamCo",
+                "missing_data": false,
+                "missing_reason": null
+              },
+              {
+                "requirement": "Docker",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No Docker experience listed in candidate data"
+              },
+              {
+                "requirement": "AWS",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No AWS experience listed in candidate data"
+              }
+            ],
+            "strengths": ["Strong streaming and JVM platform experience"],
+            "gaps": ["No Spring Boot listed", "No Docker listed"],
+            "recommendation": "Moderate Match"
+          }
+        }
+      ]
+    },
+    {
+      "job": {
+        "job_id": "JOB_FRONTEND",
+        "title": "Frontend Engineer",
+        "required_skills": ["React", "TypeScript", "CSS"],
+        "preferred_skills": ["Next.js", "GraphQL"],
+        "responsibilities": [
+          "Build accessible UI components",
+          "Own client-side performance",
+          "Collaborate with design"
+        ],
+        "experience_required_years": 2,
+        "education_requirements": ["Computer Science"],
+        "keywords": ["frontend", "UI", "SPA"]
+      },
+      "candidates": [
+        {
+          "relevance": 3,
+          "resume": {
+            "candidate_id": "FE_STRONG",
+            "name": "Ava Nguyen",
+            "skills": ["React", "TypeScript", "CSS", "Next.js", "Jest"],
+            "experience": [
+              {
+                "company": "Shoply",
+                "role": "Senior Frontend Engineer",
+                "years": 4,
+                "skills": ["React", "TypeScript", "CSS"],
+                "responsibilities": [
+                  "Built accessible UI components in React",
+                  "Improved SPA performance with TypeScript"
+                ]
+              }
+            ],
+            "projects": [
+              {
+                "name": "Design System",
+                "description": "Shared React component library",
+                "technologies": ["React", "TypeScript", "CSS"]
+              }
+            ],
+            "education": [
+              {
+                "degree": "B.S.",
+                "field": "Computer Science",
+                "institution": "Coastal University"
+              }
+            ],
+            "certifications": []
+          },
+          "llm_stub_response": {
+            "requirement_scores": [
+              {
+                "requirement": "React",
+                "score": 95,
+                "evidence": "Built accessible UI components in React at Shoply",
+                "missing_data": false,
+                "missing_reason": null
+              },
+              {
+                "requirement": "TypeScript",
+                "score": 92,
+                "evidence": "Improved SPA performance with TypeScript at Shoply",
+                "missing_data": false,
+                "missing_reason": null
+              },
+              {
+                "requirement": "CSS",
+                "score": 90,
+                "evidence": "CSS listed in skills and Design System project",
+                "missing_data": false,
+                "missing_reason": null
+              },
+              {
+                "requirement": "Next.js",
+                "score": 70,
+                "evidence": "Next.js used while Senior Frontend Engineer at Shoply",
+                "missing_data": false,
+                "missing_reason": null
+              },
+              {
+                "requirement": "GraphQL",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No GraphQL experience listed in candidate data"
+              }
+            ],
+            "strengths": ["Strong React and TypeScript UI experience"],
+            "gaps": ["No GraphQL experience listed"],
+            "recommendation": "Strong Match"
+          }
+        },
+        {
+          "relevance": 2,
+          "resume": {
+            "candidate_id": "FE_SOLID",
+            "name": "Chris Patel",
+            "skills": ["React", "JavaScript", "HTML", "CSS"],
+            "experience": [
+              {
+                "company": "MediaHub",
+                "role": "Frontend Developer",
+                "years": 2,
+                "skills": ["React", "JavaScript", "CSS"],
+                "responsibilities": ["Implemented dashboard widgets in React"]
+              }
+            ],
+            "projects": [
+              {
+                "name": "Admin Console",
+                "description": "Internal admin SPA",
+                "technologies": ["React", "CSS"]
+              }
+            ],
+            "education": [
+              {
+                "degree": "B.S.",
+                "field": "Information Systems",
+                "institution": "City College"
+              }
+            ],
+            "certifications": []
+          },
+          "llm_stub_response": {
+            "requirement_scores": [
+              {
+                "requirement": "React",
+                "score": 80,
+                "evidence": "Implemented dashboard widgets in React at MediaHub",
+                "missing_data": false,
+                "missing_reason": null
+              },
+              {
+                "requirement": "TypeScript",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No TypeScript experience listed in candidate data"
+              },
+              {
+                "requirement": "CSS",
+                "score": 75,
+                "evidence": "CSS listed in skills and Admin Console project",
+                "missing_data": false,
+                "missing_reason": null
+              },
+              {
+                "requirement": "Next.js",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No Next.js experience listed in candidate data"
+              },
+              {
+                "requirement": "GraphQL",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No GraphQL experience listed in candidate data"
+              }
+            ],
+            "strengths": ["Practical React UI experience"],
+            "gaps": ["No TypeScript listed", "No Next.js listed"],
+            "recommendation": "Moderate Match"
+          }
+        },
+        {
+          "relevance": 1,
+          "resume": {
+            "candidate_id": "FE_MARGINAL",
+            "name": "Riley Brooks",
+            "skills": ["Vue", "JavaScript", "Sass", "Webpack"],
+            "experience": [
+              {
+                "company": "Portal Inc",
+                "role": "UI Engineer",
+                "years": 3,
+                "skills": ["Vue", "JavaScript"],
+                "responsibilities": ["Built SPA screens with Vue"]
+              }
+            ],
+            "projects": [
+              {
+                "name": "Customer Portal",
+                "description": "Vue-based customer portal",
+                "technologies": ["Vue", "Sass"]
+              }
+            ],
+            "education": [
+              {
+                "degree": "B.S.",
+                "field": "Computer Science",
+                "institution": "Midwest University"
+              }
+            ],
+            "certifications": []
+          },
+          "llm_stub_response": {
+            "requirement_scores": [
+              {
+                "requirement": "React",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No React experience listed in candidate data"
+              },
+              {
+                "requirement": "TypeScript",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No TypeScript experience listed in candidate data"
+              },
+              {
+                "requirement": "CSS",
+                "score": 40,
+                "evidence": "Sass listed in skills and Customer Portal project",
+                "missing_data": false,
+                "missing_reason": null
+              },
+              {
+                "requirement": "Next.js",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No Next.js experience listed in candidate data"
+              },
+              {
+                "requirement": "GraphQL",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No GraphQL experience listed in candidate data"
+              }
+            ],
+            "strengths": ["SPA UI experience with Vue"],
+            "gaps": ["No React listed", "No TypeScript listed"],
+            "recommendation": "Weak Match"
+          }
+        },
+        {
+          "relevance": 0,
+          "resume": {
+            "candidate_id": "FE_IRRELEVANT",
+            "name": "Morgan Blake",
+            "skills": ["Java", "Spring Boot", "Kafka", "SQL"],
+            "experience": [
+              {
+                "company": "LedgerBank",
+                "role": "Backend Engineer",
+                "years": 5,
+                "skills": ["Java", "Kafka"],
+                "responsibilities": ["Built payment microservices in Java"]
+              }
+            ],
+            "projects": [
+              {
+                "name": "Ledger API",
+                "description": "Core banking API",
+                "technologies": ["Java", "Spring Boot", "Kafka"]
+              }
+            ],
+            "education": [
+              {
+                "degree": "B.S.",
+                "field": "Computer Science",
+                "institution": "North University"
+              }
+            ],
+            "certifications": []
+          },
+          "llm_stub_response": {
+            "requirement_scores": [
+              {
+                "requirement": "React",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No React experience listed in candidate data"
+              },
+              {
+                "requirement": "TypeScript",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No TypeScript experience listed in candidate data"
+              },
+              {
+                "requirement": "CSS",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No CSS experience listed in candidate data"
+              },
+              {
+                "requirement": "Next.js",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No Next.js experience listed in candidate data"
+              },
+              {
+                "requirement": "GraphQL",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No GraphQL experience listed in candidate data"
+              }
+            ],
+            "strengths": [],
+            "gaps": ["No frontend engineering experience listed"],
+            "recommendation": "Poor Match"
+          }
+        },
+        {
+          "relevance": 2,
+          "resume": {
+            "candidate_id": "FE_SEMANTIC",
+            "name": "Taylor Kim",
+            "skills": ["React Native", "JavaScript", "Styled Components"],
+            "experience": [
+              {
+                "company": "MobileFirst",
+                "role": "Mobile UI Engineer",
+                "years": 3,
+                "skills": ["React Native", "JavaScript"],
+                "responsibilities": [
+                  "Shipped cross-platform mobile UI with React Native",
+                  "Collaborated with design on component libraries"
+                ]
+              }
+            ],
+            "projects": [
+              {
+                "name": "Consumer App",
+                "description": "Mobile shopping app UI",
+                "technologies": ["React Native", "Styled Components"]
+              }
+            ],
+            "education": [
+              {
+                "degree": "B.S.",
+                "field": "Human-Computer Interaction",
+                "institution": "Design Tech"
+              }
+            ],
+            "certifications": []
+          },
+          "llm_stub_response": {
+            "requirement_scores": [
+              {
+                "requirement": "React",
+                "score": 60,
+                "evidence": "Shipped cross-platform mobile UI with React Native at MobileFirst",
+                "missing_data": false,
+                "missing_reason": null
+              },
+              {
+                "requirement": "TypeScript",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No TypeScript experience listed in candidate data"
+              },
+              {
+                "requirement": "CSS",
+                "score": 50,
+                "evidence": "Styled Components listed in skills and Consumer App project",
+                "missing_data": false,
+                "missing_reason": null
+              },
+              {
+                "requirement": "Next.js",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No Next.js experience listed in candidate data"
+              },
+              {
+                "requirement": "GraphQL",
+                "score": null,
+                "evidence": null,
+                "missing_data": true,
+                "missing_reason": "No GraphQL experience listed in candidate data"
+              }
+            ],
+            "strengths": ["UI component experience with React Native"],
+            "gaps": ["No web TypeScript listed", "No Next.js listed"],
+            "recommendation": "Moderate Match"
+          }
+        }
+      ]
+    }
+  ]
+}

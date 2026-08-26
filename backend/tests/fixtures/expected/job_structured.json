@@ -1,0 +1,13 @@
+{
+  "job_id": "JOB001",
+  "title": "Backend Engineer",
+  "required_skills": ["Java", "Spring Boot", "Kafka"],
+  "preferred_skills": ["Docker", "AWS"],
+  "responsibilities": [
+    "Design and implement REST APIs",
+    "Build event-driven microservices"
+  ],
+  "experience_required_years": 3,
+  "education_requirements": ["Bachelor's degree in Computer Science or related field"],
+  "keywords": ["microservices", "distributed systems", "backend"]
+}

@@ -1,0 +1,24 @@
+Backend Engineer
+
+We are hiring a Backend Engineer to build scalable services.
+
+Required skills:
+- Java
+- Spring Boot
+- Kafka
+
+Preferred skills:
+- Docker
+- AWS
+
+Responsibilities:
+- Design and implement REST APIs
+- Build event-driven microservices
+- Operate production services
+
+Minimum 3 years of backend development experience.
+
+Education:
+- Bachelor's degree in Computer Science or related field
+
+Keywords: microservices, distributed systems, backend
